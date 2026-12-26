@@ -1,5 +1,6 @@
 # Real-Time WebRTC & WebSocket Signaling Hub
 
+[![Node.js CI](https://github.com/syednaimulhassan/realtime-webrtc-websocket-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/syednaimulhassan/realtime-webrtc-websocket-hub/actions/workflows/ci.yml)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![WebSockets](https://img.shields.io/badge/Protocol-WebSockets-0EA5E9)](#architecture)
 [![WebRTC](https://img.shields.io/badge/Media-WebRTC%20P2P-F97316)](#architecture)
